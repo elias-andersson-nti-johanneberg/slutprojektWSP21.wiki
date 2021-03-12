@@ -11,3 +11,7 @@ Idag fortsatte jag jobba med min route där jag skapar moves. Skapade ett antal 
 2021-03-05 
 
 Idag fixade jag bild problemet som visade sig vara att jag lagt in public mappen när det bara skulle vara från upload mappen då public är osynlig för allmänheten. Sedan gjorde jag en relationstabel mellan genre och moves och ändrade i kodes så när man gör nya moves kommer det ocskå att in i denna relationstabell. Till sist började jag med inloggningen och dess funktion. Nästa gång ska jag fortsätta med de och skapa registeringen.
+
+2021-03-12
+
+Idag gjorde jag klart registreringen och inloggningen. Därefter fick jag feedback från emil att göra lägga till mapper för views. För att följa restful routes. Därefter jobbade jag med lvl tabellen och skriv in en kod som gjorde att ens lvl syntes på sin user sida. Jag hade problem med hur db skickade antingen ut hashes eller dubbelarrayer när jag bara behövde value i tabellen i db. Men de lyckades jag lösa när jag resercha lite om hur hashes funkar. Därefter jobbade jag på min user_lvl_relationship tabell asså min många till många relation och hur den då la in id till denna tabell när en användare registreras. Nästa gång ska jag jobba med min learned tabell och hur användare ska kunna välja vilka moves de har lärt sig. 
