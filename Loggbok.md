@@ -16,6 +16,10 @@ Idag fixade jag bild problemet som visade sig vara att jag lagt in public mappen
 
 Idag gjorde jag klart registreringen och inloggningen. Därefter fick jag feedback från emil att göra lägga till mapper för views. För att följa restful routes. Därefter jobbade jag med lvl tabellen och skriv in en kod som gjorde att ens lvl syntes på sin user sida. Jag hade problem med hur db skickade antingen ut hashes eller dubbelarrayer när jag bara behövde value i tabellen i db. Men de lyckades jag lösa när jag resercha lite om hur hashes funkar. Därefter jobbade jag på min user_lvl_relationship tabell asså min många till många relation och hur den då la in id till denna tabell när en användare registreras. Nästa gång ska jag jobba med min learned tabell och hur användare ska kunna välja vilka moves de har lärt sig. 
 
-2021-03-12
+2021-03-19
 
 Idag försökte jag göra en knapp i slim som skulle ifall den va pressed göra en funktion. Jag prövade flera grejer men inget ville funka. Läste om allt men kunde inte hitta något om ajg inte använde någon sorts av java script Försökte även göra css men funka inte så allt de måste jag försöka fixa nästa gång.
+
+2021-03-26
+
+Försökte lösa samma problem som förra gången men lyckades inte. Dock lär jag mig hur check boxes funkar och fick en sötrre förståelse på params.
