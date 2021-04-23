@@ -26,4 +26,7 @@ Försökte lösa samma problem som förra gången men lyckades inte. Dock lär j
 
 2021-04-16
 
-Idag löste jag problemet jag haft ett tag med min learned tabell och learning tabell. Löste problemet genom att använda ett formulär där man fick checka in ifall man vill lära sig detta movet eller om man redan kan de. Sedan tog den value och 
+Idag löste jag problemet jag haft ett tag med min learned tabell och learning tabell. Löste problemet genom att använda ett formulär där man fick checka in ifall man vill lära sig detta movet eller om man redan kan de. Sedan tog den value och genom detta value aktiverades funktioner pga av de. 
+
+2021-04-23
+Idag fixade jag så att man såg vilka moves som man har lärt sig samt vilka man tränar på just nu. Jag fixade även så att level uppdateras beroende på hur många moves du har lärt dig. Hade massa små probelem men fixade alla och de var för många att nämna. Flera funktioner gjordes för små saker. för att effektivisera programmet och vara tydligt. 
