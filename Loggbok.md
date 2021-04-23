@@ -23,3 +23,7 @@ Idag försökte jag göra en knapp i slim som skulle ifall den va pressed göra 
 2021-03-26
 
 Försökte lösa samma problem som förra gången men lyckades inte. Dock lär jag mig hur check boxes funkar och fick en sötrre förståelse på params.
+
+2021-04-16
+
+Idag löste jag problemet jag haft ett tag med min learned tabell och learning tabell. Löste problemet genom att använda ett formulär där man fick checka in ifall man vill lära sig detta movet eller om man redan kan de. Sedan tog den value och 
