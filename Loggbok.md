@@ -30,3 +30,6 @@ Idag löste jag problemet jag haft ett tag med min learned tabell och learning t
 
 2021-04-23
 Idag fixade jag så att man såg vilka moves som man har lärt sig samt vilka man tränar på just nu. Jag fixade även så att level uppdateras beroende på hur många moves du har lärt dig. Hade massa små probelem men fixade alla och de var för många att nämna. Flera funktioner gjordes för små saker. för att effektivisera programmet och vara tydligt. 
+
+2021-04-26
+Idag fixade jag de sista små fixet. T.ex. att ifall man lär sig ett move så försvinner det ur move listan. Jag fixade även massor av css för att göra sida trevligare och jag gjorde klart och fixade yardoc. Hade lite problem med git när jag gjorde yardoc men med hjälp av ninus löste vi det. Vi behövde bara göra de från git terminalen istället för cmd. Google chrome bråkade också när jag gjorde css och ville inte uppdatera men ladda ner en extension som fixade det. 
