@@ -33,3 +33,6 @@ Idag fixade jag så att man såg vilka moves som man har lärt sig samt vilka ma
 
 2021-04-26
 Idag fixade jag de sista små fixet. T.ex. att ifall man lär sig ett move så försvinner det ur move listan. Jag fixade även massor av css för att göra sida trevligare och jag gjorde klart och fixade yardoc. Hade lite problem med git när jag gjorde yardoc men med hjälp av ninus löste vi det. Vi behövde bara göra de från git terminalen istället för cmd. Google chrome bråkade också när jag gjorde css och ville inte uppdatera men ladda ner en extension som fixade det. 
+
+2021-05-07 
+Idag började jag på en delete funktion för users. Jag fixade även lite DRY kod och fixade en connect to db funktion. Så att den connectar till data basen i början. Jag tog även bort sessions från model och ska fråga om det är okej att session tillges i model. Nästa gång ska jag göra klart delete funktionen för users samt göra så man kan ändra usernames. 
