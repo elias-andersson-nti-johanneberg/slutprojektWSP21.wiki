@@ -36,3 +36,6 @@ Idag fixade jag de sista små fixet. T.ex. att ifall man lär sig ett move så f
 
 2021-05-07 
 Idag började jag på en delete funktion för users. Jag fixade även lite DRY kod och fixade en connect to db funktion. Så att den connectar till data basen i början. Jag tog även bort sessions från model och ska fråga om det är okej att session tillges i model. Nästa gång ska jag göra klart delete funktionen för users samt göra så man kan ändra usernames. 
+
+2021-05-18 
+Gjorde klart Delete funktion och att byta användarnamn. Behöver dock dokumenteras och valideras. Nästa gång ska jag validera , kolla route namnen och fixa inloggnings försöken.
